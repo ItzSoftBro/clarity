@@ -1,0 +1,9 @@
+{
+  "name": "LIFE OS \u2014 Personal Command Centre",
+  "short_name": "LIFE OS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090c12",
+  "theme_color": "#0b0e14",
+  "description": "Your personal command centre"
+}
